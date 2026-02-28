@@ -1,22 +1,22 @@
 {
   "name": "ssh-totp-example",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "private": true,
   "scripts": {
     "start": "npx tsx src/app.ts"
   },
   "dependencies": {
-    "dotenv": "^16.4.5",
+    "dotenv": "^17.3.1",
     "log-beautify": "^1.2.0",
-    "node-ssh": "^13.2.0",
-    "nodemon": "^3.1.4",
-    "totp-generator": "^1.0.0"
+    "node-ssh": "^13.2.1",
+    "nodemon": "^3.1.14",
+    "totp-generator": "^2.0.1"
   },
   "devDependencies": {
-    "@types/dotenv": "^8.2.0",
-    "@types/node": "^22.0.0",
-    "@types/node-ssh": "^7.0.6",
+    "@types/dotenv": "^8.2.3",
+    "@types/node": "^25.3.2",
+    "@types/node-ssh": "^11.0.0",
     "@types/totp-generator": "^0.0.8",
-    "tsx": "^4.16.3"
+    "tsx": "^4.21.0"
   }
 }
