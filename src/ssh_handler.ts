@@ -16,8 +16,10 @@ async function test() {
         onKeyboardInteractive: (name, instructions, instructionsLang, prompts, finish) => {
             logger.log('Keyboard interactive');
             logger.log(prompts[0].prompt);
-            const otp = totpHandler.generateTOTP(); // Assuming generateTOTP returns a string
-            finish([otp]);
+            // Assuming generateTOTP returns a string
+            totpHandler.generateTOTP().then((otp) => {
+                finish([otp]);
+            });
         }
     };
 
